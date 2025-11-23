@@ -1,0 +1,131 @@
+/* -------------------------- */
+/* Global Styles              */
+/* -------------------------- */
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #eef2f3, #dfe9f3);
+    color: #333;
+    line-height: 1.7;
+}
+
+/* -------------------------- */
+/* Header                     */
+/* -------------------------- */
+header {
+    background: #1e1f26;
+    color: #fff;
+    padding: 2rem 0;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.3rem;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* -------------------------- */
+/* Navigation                 */
+/* -------------------------- */
+nav ul {
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 18px;
+}
+
+nav ul li a {
+    color: #ffffffcc;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #64b5f6;
+}
+
+/* -------------------------- */
+/* Section Container          */
+/* -------------------------- */
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 35px;
+    background: #ffffffee;
+    border-radius: 18px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* -------------------------- */
+/* Section Titles             */
+/* -------------------------- */
+section h2 {
+    margin-top: 0;
+    font-size: 2rem;
+    color: #1e1f26;
+    border-left: 6px solid #4a90e2;
+    padding-left: 12px;
+    font-weight: 600;
+}
+
+/* -------------------------- */
+/* Profile Image              */
+/* -------------------------- */
+.profile-image {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border: 5px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* -------------------------- */
+/* Project Cards              */
+/* -------------------------- */
+.project {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 14px;
+    background: #fafbff;
+    border: 1px solid #e0e4ed;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+    transition: 0.25s ease;
+}
+
+.project:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 26px rgba(0,0,0,0.12);
+}
+
+.project-image {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* -------------------------- */
+/* Footer                     */
+/* -------------------------- */
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    background-color: #1e1f26;
+    color: #fff;
+    margin-top: 60px;
+    font-size: 0.95rem;
+    letter-spacing: 0.7px;
+}
